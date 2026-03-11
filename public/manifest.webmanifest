@@ -1,0 +1,17 @@
+{
+  "name": "Longhorn Pulse",
+  "short_name": "Pulse",
+  "description": "UT Austin class routes with a live next-building map and weekly campus planner.",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
